@@ -1,0 +1,19 @@
+{
+  "name": "code2hire-jobs-qa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cypress run",
+    "cy:run": "cypress run",
+    "cy:open": "cypress open"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^16.5.1",
+    "cypress-mochawesome-reporter": "^5.0.0"
+  }
+}
