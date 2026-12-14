@@ -6,10 +6,6 @@ pipeline {
     disableConcurrentBuilds()
   }
 
-  environment {
-    CYPRESS_ADMIN_PASSWORD = credentials('CODE2HIRE_ADMIN_PASSWORD')
-  }
-
   stages {
     stage('Checkout') {
       steps {
